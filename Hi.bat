@@ -13,5 +13,5 @@ powershell -Command ^
     "while($true) {" ^
     "  $randSpeed = Get-Random -Minimum 1 -Maximum 21;" ^
     "  $winApi::SystemParametersInfo($SPI_SETMOUSESPEED, 0, $randSpeed, 0);" ^
-    "  Start-Sleep -Seconds 10;" ^
+    "  Start-Sleep -Seconds 300;" ^
     "}"
